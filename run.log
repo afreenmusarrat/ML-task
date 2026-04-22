@@ -1,0 +1,10 @@
+2026-04-22 19:39:39,682 - INFO - Job start timestamp
+2026-04-22 19:39:39,685 - INFO - Config loaded + validated (seed=42, window=5, version=v1)
+2026-04-22 19:39:39,742 - ERROR - Validation error / Exception: Missing required column (close)
+2026-04-22 19:39:39,743 - INFO - Job end + status: error
+2026-04-22 19:54:49,666 - INFO - Job start timestamp
+2026-04-22 19:54:49,666 - INFO - Config loaded + validated (seed=42, window=5, version=v1)
+2026-04-22 19:54:49,795 - INFO - Rows loaded: 10000
+2026-04-22 19:54:49,795 - INFO - Processing steps: computing rolling mean and generating signals
+2026-04-22 19:54:49,810 - INFO - Metrics summary: rows_processed=10000, signal_rate=0.4989
+2026-04-22 19:54:49,810 - INFO - Job end + status: success
