@@ -16,7 +16,7 @@ docker run --rm mlops-task
 
 ## Example metrics output:
 
-# Success Output(json):
+## Success Output(json):
 {
 "version": "v1",
 "rows_processed": 10000,
@@ -28,7 +28,7 @@ docker run --rm mlops-task
 }
 
 
-# Error Output(json):
+## Error Output(json):
 {
 "version": "v1",
 "status": "error",
