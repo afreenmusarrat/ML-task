@@ -32,5 +32,5 @@ docker run --rm mlops-task
 {
 "version": "v1",
 "status": "error",
-"error_message": "Description of what went wrong"
+"error_message": "Missing required column (close)"
 }
